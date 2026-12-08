@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tgsearch": {
+      "command": "uv",
+      "args": ["run", "--no-sync", "tgsearch-mcp"]
+    }
+  }
+}

@@ -1,0 +1,26 @@
+# Messages, FTS5/vector indexes and logs — 1.7 GB, rebuilt with `tgs index <result.json>`
+/data/
+
+# BGE-M3 and bge-reranker-v2-m3 GGUF — 1.2 GB, downloaded separately
+/models/
+
+# Vendored llama.cpp build
+/.runtime/
+
+# Python
+/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+/.pytest_cache/
+/build/
+/dist/
+
+# Claude Code per-machine settings
+/.claude/settings.local.json
+
+# Editors and OS
+*.swp
+.idea/
+.vscode/
+.DS_Store

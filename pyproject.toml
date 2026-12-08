@@ -1,0 +1,25 @@
+[project]
+name = "tgsearch"
+version = "0.1.0"
+description = "Local hybrid semantic search over a Telegram group export"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=2.2",
+    "numpy>=2.0",
+    "simplemma>=1.1",
+    "sqlite-vec>=0.1.9",
+]
+
+[project.scripts]
+tgs = "tgsearch.cli:main"
+tgsearch-mcp = "tgsearch.mcp_server:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
